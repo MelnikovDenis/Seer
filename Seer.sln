@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Seer.App", "Seer.App\Seer.App.csproj", "{845E1B0E-30BC-413F-B513-8609946C4AFD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Seer.Console", "Seer.Console\Seer.Console.csproj", "{4DFE9CA8-821D-4826-BFA6-B098B44874E3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{845E1B0E-30BC-413F-B513-8609946C4AFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{845E1B0E-30BC-413F-B513-8609946C4AFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{845E1B0E-30BC-413F-B513-8609946C4AFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{845E1B0E-30BC-413F-B513-8609946C4AFD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4DFE9CA8-821D-4826-BFA6-B098B44874E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DFE9CA8-821D-4826-BFA6-B098B44874E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DFE9CA8-821D-4826-BFA6-B098B44874E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DFE9CA8-821D-4826-BFA6-B098B44874E3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {314221E9-D7CA-48CB-ADF0-AEB931FFE025}
+	EndGlobalSection
+EndGlobal
